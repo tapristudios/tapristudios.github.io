@@ -3,7 +3,7 @@
 Official website, privacy policies and support for Tapri Studios games.
 
 - Website: https://tapristudios.github.io/
-- PowerShot Cricket privacy policy: https://tapristudios.github.io/privacy.html
+- Cricket Supercharged privacy policy: https://tapristudios.github.io/privacy.html
 - Contact: tapristudios@gmail.com
 
 Plain HTML and CSS. There is no JavaScript, build step, framework, external font, cookie or tracker.
@@ -11,7 +11,7 @@ Plain HTML and CSS. There is no JavaScript, build step, framework, external font
 | File | Purpose |
 | --- | --- |
 | `index.html` | Home page: studio, games and contact |
-| `privacy.html` | PowerShot Cricket privacy policy |
+| `privacy.html` | Cricket Supercharged privacy policy |
 | `styles.css` | Styles shared by every page |
 | `favicon.svg` | Browser tab icon |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
@@ -42,7 +42,7 @@ Open http://127.0.0.1:8000/ and press Ctrl+C in the terminal when you are done.
 
 ## Add the Google Play link
 
-When PowerShot Cricket is live, open `index.html` and replace `<span class="status">Coming Soon</span>` with:
+When Cricket Supercharged is live, open `index.html` and replace `<span class="status">Coming Soon</span>` with:
 
 ```html
 <a class="button" href="STORE PAGE ADDRESS">Get it on Google Play</a>
@@ -57,7 +57,7 @@ Copy the address from the game's public store page. Update the "coming soon" wor
 3. Copy `privacy.html` to a new file such as `privacy-game-name.html`, and write a policy that is true for that game. Change its title, description, canonical address and `og:url`.
 4. Link the new policy from the game's article.
 
-Keep `privacy.html` at its present address, because PowerShot Cricket and Google Play link to it. Once there are several policies, the Privacy links in the header and footer can point to a page that lists them.
+Keep `privacy.html` at its present address, because Cricket Supercharged and Google Play link to it. Once there are several policies, the Privacy links in the header and footer can point to a page that lists them.
 
 ## Update the privacy policy
 
